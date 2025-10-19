@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A9660D-CDDF-4209-BBE2-D8C17B23F1AE}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\valer\\source\\repos\\usuariosformulario\\accesodatos\\accesousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A9660D-CDDF-4209-BBE2-D8C17B23F1AE}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\accesousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\usuariosformulario\\frmverusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\frmverusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|c:\\users\\valer\\source\\repos\\usuariosformulario\\usuariosformulario\\frmverusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\frmverusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|c:\\users\\valer\\source\\repos\\usuariosformulario\\usuariosformulario\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\usuariosformulario\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\frmagregarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\usuariosformulario\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\usuariosformulario\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20DEDFEE-D080-4E54-9AF0-6FE6279F8EE2}|UsuariosFormulario\\UsuariosFormulario.csproj|solutionrelative:usuariosformulario\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02C61CBB-C0B9-4182-B2E8-61B30C2D2FAE}|Logica\\Logica.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\logica\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02C61CBB-C0B9-4182-B2E8-61B30C2D2FAE}|Logica\\Logica.csproj|solutionrelative:logica\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27299F0-E070-4737-B3BB-D3A927E1CA9D}|Entidades\\Entidades.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\entidades\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27299F0-E070-4737-B3BB-D3A927E1CA9D}|Entidades\\Entidades.csproj|solutionrelative:entidades\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27299F0-E070-4737-B3BB-D3A927E1CA9D}|Entidades\\Entidades.csproj|C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27299F0-E070-4737-B3BB-D3A927E1CA9D}|Entidades\\Entidades.csproj|solutionrelative:entidades\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1A9660D-CDDF-4209-BBE2-D8C17B23F1AE}|AccesoDatos\\AccesoDatos.csproj|c:\\users\\valer\\source\\repos\\usuariosformulario\\accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1A9660D-CDDF-4209-BBE2-D8C17B23F1AE}|AccesoDatos\\AccesoDatos.csproj|solutionrelative:accesodatos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "UsuariosFormulario\\FrmAgregarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:04:26.382Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\Form1.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\Form1.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\Form1.cs",
+              "RelativeToolTip": "UsuariosFormulario\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:55:29.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmAgregarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "RelativeToolTip": "UsuariosFormulario\\FrmAgregarUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T05:31:54.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmVerUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmVerUsuarios.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\FrmVerUsuarios.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmVerUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "UsuariosFormulario\\FrmVerUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:59:02.65Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmVerUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmVerUsuarios.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\FrmVerUsuarios.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\FrmVerUsuarios.cs",
+              "RelativeToolTip": "UsuariosFormulario\\FrmVerUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:59:19.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccesoUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\AccesoDatos\\AccesoUsuario.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\AccesoUsuario.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\AccesoDatos\\AccesoUsuario.cs",
+              "RelativeToolTip": "AccesoDatos\\AccesoUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:35:09.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\Form1.cs",
+              "RelativeDocumentMoniker": "UsuariosFormulario\\Form1.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\UsuariosFormulario\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "UsuariosFormulario\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:46:12.092Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioManejador.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Logica\\UsuarioManejador.cs",
+              "RelativeDocumentMoniker": "Logica\\UsuarioManejador.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Logica\\UsuarioManejador.cs",
+              "RelativeToolTip": "Logica\\UsuarioManejador.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAiwNgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:50:53.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Entidades\\Usuarios.cs",
+              "RelativeDocumentMoniker": "Entidades\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Entidades\\Usuarios.cs",
+              "RelativeToolTip": "Entidades\\Usuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:45:05.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Permisos.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Entidades\\Permisos.cs",
+              "RelativeDocumentMoniker": "Entidades\\Permisos.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\Entidades\\Permisos.cs",
+              "RelativeToolTip": "Entidades\\Permisos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:45:28.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\AccesoDatos\\Conexion.cs",
+              "RelativeDocumentMoniker": "AccesoDatos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\valer\\source\\repos\\UsuariosFormulario\\AccesoDatos\\Conexion.cs",
+              "RelativeToolTip": "AccesoDatos\\Conexion.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:40:18.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
